@@ -4,7 +4,14 @@ Aplicación web de gestión de menú, clientes y pedidos para el Laboratorio 4 d
 
 ## Integrantes
 
-- Completar aquí los nombres de los integrantes del equipo.
+- Jeifher Fuentes
+- Andrés Pérez
+
+## Documentación
+
+- [Diagrama de clases](docs/diagrama-clases.png)
+- [Modelo de base de datos](docs/modelo-base-datos.png)
+- [Historias de usuario adicionales](docs/historias-usuario-adicionales.md)
 
 ## Tecnologías
 
