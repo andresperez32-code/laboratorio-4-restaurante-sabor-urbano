@@ -1,0 +1,4 @@
+const money = n => '$' + new Intl.NumberFormat('es-CO',{maximumFractionDigits:0}).format(n);
+function recalculate(){let total=0;document.querySelectorAll('.product-row').forEach(row=>{const price=Number(row.querySelector('.unit')?.dataset.price||0);const input=row.querySelector('.qty');const qty=Math.max(0,Number.parseInt(input.value||'0',10)||0);if(Number(input.value)<0) input.value=0;const subtotal=price*qty;row.querySelector('.subtotal').textContent=money(subtotal);total+=subtotal;});document.querySelector('#grandTotal').textContent=money(total)+' COP';}
+document.querySelectorAll('.qty').forEach(input=>input.addEventListener('input',recalculate));
+document.querySelector('#orderForm')?.addEventListener('submit',e=>{const hasItems=[...document.querySelectorAll('.qty')].some(i=>Number.parseInt(i.value,10)>0);if(!hasItems){e.preventDefault();alert('Agrega al menos un producto con cantidad mayor que cero.');}});recalculate();
